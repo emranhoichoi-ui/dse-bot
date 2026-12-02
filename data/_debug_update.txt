@@ -1,5 +1,5 @@
-=== update_data run 2026-12-02T06:09:35.884600 ===
+=== update_data run 2026-12-02T09:58:02.026583 ===
 DSE data update shuru...
-Live market: sessionDate=2026-12-01 tradingDay=True phase=open tradeTime=Dec 02, 2026 at 12:08 PM
-Live API: 398 instrument, 0 traded
-Kono data pawa jaini - update skip
+Live market: sessionDate=2026-12-02 tradingDay=True phase=closed tradeTime=Dec 02, 2026 at 2:40 PM
+Live API: 629 instrument, 381 traded
+Done! Date:2026-12-02 Updated:381 Skipped(already exists):0
