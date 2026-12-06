@@ -1,5 +1,5 @@
-=== update_data run 2026-12-06T11:59:38.219080 ===
+=== update_data run 2026-12-06T17:28:27.614979 ===
 DSE data update shuru...
 Live market: sessionDate=2026-12-06 tradingDay=True phase=closed tradeTime=Dec 06, 2026 at 2:40 PM
 Live API: 629 instrument, 382 traded
-Done! Date:2026-12-06 Updated:382 Skipped(already exists):0
+Done! Date:2026-12-06 Updated:0 Skipped(already exists):382
