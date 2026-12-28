@@ -1,6 +1,6 @@
-Trading dates to fill: 241
-From 2026-01-25 to 2026-12-27
-Dates already filled: 212
+Trading dates to fill: 242
+From 2026-01-25 to 2026-12-28
+Dates already filled: 213
 Dates to fill: 29
 [1/29] Fetching 2026-01-25...
 === DEBUG for 2026-01-25 ===
@@ -93,9 +93,9 @@ Gone. This page belonged to the old DSE website and has been retired.
 [28/29] Fetching 2026-12-16...
   2026-12-16: HTTP 410
   No data for 2026-12-16 (market may have been closed, or fetch failed)
-[29/29] Fetching 2026-12-27...
-  2026-12-27: HTTP 410
-  No data for 2026-12-27 (market may have been closed, or fetch failed)
+[29/29] Fetching 2026-12-28...
+  2026-12-28: HTTP 410
+  No data for 2026-12-28 (market may have been closed, or fetch failed)
 
 === DONE ===
 Filled 0 dates, 0 total rows added
