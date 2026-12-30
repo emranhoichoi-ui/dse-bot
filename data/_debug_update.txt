@@ -1,5 +1,4 @@
-=== update_data run 2026-12-30T10:32:25.714659 ===
+=== update_data run 2026-12-30T16:33:27.215579 ===
 DSE data update shuru...
-Live market: sessionDate=2026-12-30 tradingDay=True phase=closed tradeTime=Dec 30, 2026 at 3:10 PM
-Live API: 628 instrument, 388 traded
-Done! Date:2026-12-30 Updated:388 Skipped(already exists):0
+Live API error: 'NoneType' object has no attribute 'get'
+Kono data pawa jaini - update skip
